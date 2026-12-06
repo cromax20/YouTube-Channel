@@ -96,12 +96,25 @@ def trim_silence(a, thr=0.012, keep=0.04):
     return a[max(0, idx[0] - k): min(len(a), idx[-1] + k)]
 
 
+def voice_style(spec):
+    """'am_michael' or a blend like 'am_michael:0.55+am_fenrir:0.45'."""
+    if "+" not in spec and ":" not in spec:
+        return spec
+    k = tts_engine()
+    total = None
+    for part in spec.split("+"):
+        name, w = (part.split(":") + ["1"])[:2]
+        v = k.get_voice_style(name) * float(w)
+        total = v if total is None else total + v
+    return total
+
+
 def synth(text, voice, speed, path):
     if os.path.exists(path):
         a, _ = sf.read(path, dtype="float32")
         return a
     k = tts_engine()
-    a, sr = k.create(text, voice=voice, speed=speed, lang="en-us")
+    a, sr = k.create(text, voice=voice_style(voice), speed=speed, lang="en-gb" if voice.startswith("b") else "en-us")
     assert sr == SR
     a = trim_silence(np.asarray(a, dtype=np.float32))
     sf.write(path, a, SR)
@@ -143,21 +156,57 @@ def autoframe(img, bg, fill=0.86, max_zoom=1.55):
     return img.crop((int(left), int(top), int(left + cw), int(top + ch))).resize((w, h), Image.LANCZOS)
 
 
-MOTIONS = ["in", "out", "right", "in", "left", "out"]
+MOTIONS = ["in", "right", "in", "out", "left", "in"]
 
 
-def zoom_expr(kind, n):
-    if kind == "in":
-        return f"1.0+0.055*on/{n}", "(iw-iw/zoom)/2", "(ih-ih/zoom)/2"
+POP = 9          # frames of the "pop-in" at each new image
+DRIFT = 0.075    # zoom gained over a shot (noticeable, not sleepy)
+CUT_AFTER = 5.2  # seconds: longer scenes get a mid-scene punch-in cut
+
+
+def zoom_expr(kind, n, cut=None, seed=0):
+    """Dynamic camera: quick ease-out pop at the start, steady drift, optional punch-in cut."""
+    pop = f"0.11*pow(1-min(on/{POP},1),3)"
+    if kind == "static":
+        return "1", "0", "0"
+    A = cut or n
     if kind == "out":
-        return f"1.055-0.055*on/{n}", "(iw-iw/zoom)/2", "(ih-ih/zoom)/2"
-    if kind == "right":
-        return "1.06", f"(iw-iw/zoom)*on/{n}", "(ih-ih/zoom)/2"
-    if kind == "left":
-        return "1.06", f"(iw-iw/zoom)*(1-on/{n})", "(ih-ih/zoom)/2"
-    if kind == "punch":
-        return f"1.0+0.10*on/{n}", "(iw-iw/zoom)/2", "(ih-ih/zoom)/2"
-    return "1", "0", "0"
+        zA = f"1.0+{DRIFT}*(1-on/{A})+{pop}"
+    elif kind == "punch":
+        zA = f"1.0+0.14*on/{A}+{pop}"
+    else:
+        zA = f"1.0+{DRIFT}*on/{A}+{pop}"
+    fxA = {"left": f"0.5+0.06*(1-on/{A})-0.03", "right": f"0.5-0.03+0.06*on/{A}"}.get(kind, "0.5")
+    if cut:
+        fx = (0.44, 0.56, 0.5)[seed % 3]
+        zB = f"1.17+0.05*(on-{cut})/{n - cut}"
+        z = f"if(lt(on,{cut}),{zA},{zB})"
+        fxe = f"if(lt(on,{cut}),{fxA},{fx})"
+        fye = f"if(lt(on,{cut}),0.5,0.54)"
+    else:
+        z, fxe, fye = zA, fxA, "0.5"
+    zz = f"({z})"  # use the same expression (zoompan's 'zoom' lags one frame on frame 0)
+    x = f"max(0,min(iw-iw/{zz},({fxe})*iw-iw/{zz}/2))"
+    y = f"max(0,min(ih-ih/{zz},({fye})*ih-ih/{zz}/2))"
+    return z, x, y
+
+
+def whoosh(dur=0.28):
+    """Soft transition swoosh made from filtered noise (original, no licensing)."""
+    rng = np.random.default_rng(7)
+    n = int(dur * SR)
+    t = np.linspace(0, 1, n)
+    noise = rng.standard_normal(n)
+    # sweep a simple resonant low-pass upward
+    out = np.zeros(n)
+    y1 = 0.0
+    for i in range(n):
+        a = 0.02 + 0.25 * t[i]
+        y1 += a * (noise[i] - y1)
+        out[i] = y1
+    env = np.sin(np.pi * t) ** 2
+    out = out * env
+    return (out / (np.max(np.abs(out)) + 1e-9)).astype(np.float32)
 
 
 def run(cmd):
@@ -168,9 +217,12 @@ def run(cmd):
         raise SystemExit("ffmpeg failed")
 
 
-def make_clip(img, n, motion, out):
-    z, x, y = zoom_expr(motion, n)
-    vf = f"zoompan=z='{z}':x='{x}':y='{y}':d=1:s=1920x1080:fps={FPS},format=yuv420p"
+def make_clip(img, n, motion, out, cut=None, seed=0):
+    z, x, y = zoom_expr(motion, n, cut, seed)
+    # zoompan ignores x/y on its very first output frame -> render one extra frame and drop it
+    z, x, y = (e.replace("on", "(on-1)") for e in (z, x, y))
+    vf = (f"zoompan=z='{z}':x='{x}':y='{y}':d=1:s=1920x1080:fps={FPS},"
+          f"trim=start_frame=1,setpts=PTS-STARTPTS,format=yuv420p")
     run(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-framerate", str(FPS), "-i", img, "-vf", vf,
          "-frames:v", str(n), "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-tune", "animation",
          "-g", "60", "-r", str(FPS), out])
@@ -213,9 +265,14 @@ def load_script(folder):
     return mod.V
 
 
-def build(folder, preview=False, only=None, jobs=4):
+def build(folder, preview=False, only=None, jobs=4, limit=None):
     V = load_script(folder)
     slug = os.path.basename(os.path.normpath(folder))
+    if limit:  # quick sample of the first N scenes
+        V.scenes = V.scenes[:limit]
+        V.chapters = [c for c in V.chapters if c[0] < limit]
+        V.shorts = []
+        slug += "-sample"
     bd = os.path.join(folder, "build")
     out = os.path.join(folder, "output")
     for d in ("audio", "img", "small", "clips"):
@@ -270,7 +327,13 @@ def build(folder, preview=False, only=None, jobs=4):
     # music bed, mixed low under the voice
     bed = make_bed(total, seed=V.music_seed)
     bed = np.pad(bed, (0, max(0, len(voice) - len(bed))))[: len(voice)]
-    mix = voice / (np.max(np.abs(voice)) + 1e-9) * 0.9 + bed * 0.075
+    sfx = np.zeros_like(voice)
+    wh = whoosh()
+    for tl in timeline[1:]:
+        st = int(tl["start"] * SR) - len(wh) // 2
+        if st > 0:
+            sfx[st:st + len(wh)] += wh[: len(sfx) - st]
+    mix = voice / (np.max(np.abs(voice)) + 1e-9) * 0.9 + bed * 0.075 + sfx * 0.05
     sf.write(os.path.join(bd, "mix.wav"), mix.astype(np.float32), SR)
 
     # ---------- subtitles + chapters -----------------------------------
@@ -289,7 +352,9 @@ def build(folder, preview=False, only=None, jobs=4):
             sc = V.scenes[i]
             motion = sc["motion"] or MOTIONS[i % len(MOTIONS)]
             p = os.path.join(bd, "clips", f"{i:03d}.mp4")
-            make_clip(os.path.join(bd, "img", f"{i:03d}.png"), timeline[i]["n"], motion, p)
+            n = timeline[i]["n"]
+            cut = int(n * 0.52) if (n / FPS > CUT_AFTER and motion not in ("punch", "static")) else None
+            make_clip(os.path.join(bd, "img", f"{i:03d}.png"), n, motion, p, cut, i)
         with ThreadPoolExecutor(jobs) as ex:
             for k, _ in enumerate(ex.map(clip_job, range(N))):
                 if k % 20 == 0:
@@ -417,5 +482,6 @@ if __name__ == "__main__":
     ap.add_argument("--preview", action="store_true")
     ap.add_argument("--only", choices=["shorts"])
     ap.add_argument("--jobs", type=int, default=4)
+    ap.add_argument("--limit", type=int, help="only render the first N scenes (quick sample)")
     a = ap.parse_args()
-    build(a.folder, a.preview, a.only, a.jobs)
+    build(a.folder, a.preview, a.only, a.jobs, a.limit)

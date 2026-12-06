@@ -6,7 +6,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "..", "engine")
 from build import Video  # noqa: E402
 from draw import *  # noqa: E402,F401,F403
 
-V = Video("Why You Procrastinate (It's Not Laziness)", voice="af_heart", speed=1.0, music_seed=0)
+V = Video("Why You Procrastinate (It's Not Laziness)", voice="am_michael:0.55+am_fenrir:0.45", speed=1.08, music_seed=0)
 s = V.s
 
 # Max = our recurring stick-figure hero (plain, round head).

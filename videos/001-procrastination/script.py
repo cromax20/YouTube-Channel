@@ -59,7 +59,6 @@ V.chapter("1. It's not laziness")
 # =====================================================================
 s("Part one. It's not laziness.",
   lambda c: section_card(c, 1, "It's not laziness", "What procrastination really is"), motion="in", pause=0.6)
-V.mark("short1_start")
 s("Here's a simple question. If procrastination were just laziness, why do procrastinators often work so hard on everything except the one thing they're avoiding?",
   lambda c: (figure(c, 500, pose="lift", face="determined", item=None), draw_item(c, "dumbbell", (500, 470), 1.8, 1),
              figure(c, 960, pose="hold", face="happy", item="coffee"),
@@ -86,6 +85,7 @@ s("That's what makes procrastination so strange. It's not a lack of information.
 s("So what's going on? The answer researchers keep coming back to is mood.",
   lambda c: (figure(c, 760, pose="think", face="thinking"), bubble(c, (950, 220, 1550, 520), "", tail=(860, 600), kind="thought"),
              heart(c, (1250, 370), 120, "red")))
+V.mark("short1_start")
 s("When you think about a task that feels boring, confusing, or threatening, it creates a small wave of negative emotion.",
   lambda c: (max_desk(c, face="worried", pose="sit_think", screen="red"), cloud(c, (980, 220), 1.0, "gray", rain=True)))
 s("Maybe it's anxiety about doing it badly. Maybe it's boredom. Maybe it's that heavy feeling of not knowing where to begin.",

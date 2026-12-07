@@ -116,7 +116,7 @@ s("And as long as you never really start, nobody can judge the result. Not even 
   lambda c: (figure(c, 960, pose="scared", face="worried", s=1.4), shield(c, (960, 560)), arrow(c, (380, 400), (720, 480), "red"),
              label(c, (380, 330), "Judgment", fill="rose")))
 s("It's a lot easier to tell yourself 'I could have done great if I'd had more time' than to try your best and risk finding out it wasn't enough.",
-  lambda c: (figure(c, 760, pose="shrug", face="smug"), bubble(c, (950, 200, 1650, 480), "I work better under pressure!", tail=(840, 560), size=58)))
+  lambda c: (figure(c, 760, pose="shrug", face="smug"), bubble(c, (860, 200, 1560, 440), "I work better under pressure!", tail=(860, 540), size=58)))
 s("In other words, procrastination is not a character flaw. It's an emotional coping strategy. A bad one, but a very human one.",
   lambda c: (figure(c, 960, pose="hips", face="happy", s=1.5), heart(c, (960, 300), 90, "pink"),
              caption(c, "NOT A CHARACTER FLAW")))
@@ -232,6 +232,12 @@ s("So 'I've got plenty of time' feels true right up until it suddenly isn't.",
   lambda c: (hourglass(c, (960, 480), 1.6), figure(c, 1400, pose="scared", face="shocked", facing=-1), effects(c, "exclaim", (1400, 330))))
 s("It's also why procrastination is so common. Studies suggest that up to eighty to ninety-five percent of college students procrastinate, and around one in five adults are chronic procrastinators.",
   lambda c: (crowd(c, 10, 2), caption(c, "1 IN 5 ADULTS = CHRONIC")))
+s("And it's nothing new. Around 2,700 years ago, the Greek poet Hesiod was already warning people not to put off their work until tomorrow and the day after.",
+  lambda c: (figure(c, 760, pose="point_up", face="determined", acc="crown"), paper_scroll(c, (1300, 480), "Don't put it off until tomorrow!"),
+             caption(c, "~700 BC")))
+s("Ancient philosophers even had a word for acting against your own better judgment: akrasia. Humans have been fighting this battle for a very, very long time.",
+  lambda c: (bigtext(c, "AKRASIA", 330, 150, "purple"), figure(c, 760, pose="shrug", face="worried", s=1.1), figure(c, 1160, pose="facepalm", face="guilty", s=1.1, acc="crown", facing=-1)),
+  speak="Ancient philosophers even had a word for acting against your own better judgment: ah-crazy-ah. Humans have been fighting this battle for a very, very long time.")
 s("You're definitely not alone.",
   lambda c: (crowd(c, 5, None, faces=("happy", "laugh", "happy", "content", "happy")), effects(c, "hearts", (960, 300))))
 s("The good news is that the equation also tells us exactly what to fix. Increase confidence. Increase value. Reduce impulsiveness. Shrink the delay.",
@@ -357,6 +363,9 @@ s("If it's 7 PM, then I sit at my desk and open chapter three. If I finish lunch
 s("A large analysis of 94 studies found that if-then plans had a medium to large effect on actually reaching goals.",
   lambda c: (chart(c, (500, 260, 1420, 780), bars=[(4, "gray"), (8, "green")]), label(c, (730, 820), "Vague goal", size=38),
              label(c, (1190, 820), "If-then plan", size=38), caption(c, "94 STUDIES")))
+s("They work even better for your obstacles. If I feel the urge to check my phone, then I put it in a drawer and take one deep breath. You're planning for the moment the monster shows up.",
+  lambda c: (figure(c, 620, pose="stop", face="determined"), monster(c, (1100, 560), 0.9, face="sad"), arrow(c, (1260, 520), (1450, 620), "ink"),
+             desk(c, 1550, laptop=False), phone_big(c, (1550, 640), 0.3)))
 s("They work because they take the decision out of the moment. When 7 PM arrives, you're not negotiating with yourself. You've already decided.",
   lambda c: (figure(c, 760, pose="stop", face="determined"), monster(c, (1300, 560), 1.0, face="sad"),
              bubble(c, (400, 150, 1000, 360), "Already decided.", tail=(760, 440), size=60)))
@@ -434,6 +443,13 @@ s("Remember, tasks with no personal meaning are procrastination magnets. 'Do the
 s("You don't need to love the task. You just need to see the line between the task and something you love.",
   lambda c: (figure(c, 560, pose="hold", face="neutral", item="paper"), c.stroke([(700, 560), (1220, 560)], 8, "red"),
              figure(c, 1360, pose="cheer", face="excited", facing=-1), sun(c, (1360, 260), 60)))
+s("Before we wrap up, let's bust one last myth. A lot of people say, 'But I work better under pressure.'",
+  lambda c: (figure(c, 760, pose="hips", face="smug", acc="cap"), bubble(c, (860, 200, 1560, 440), "I work better under pressure!", tail=(860, 540), size=58),
+             caption(c, "MYTH?")))
+s("Research mostly disagrees. Across many studies, procrastination is linked to slightly worse performance, not better.",
+  lambda c: (chart(c, (460, 260, 1460, 780), "down", "red"), caption(c, "MOSTLY... NO")))
+s("Pressure makes you feel productive because you're finally working. But you lose the time you'd normally use to rethink, revise, and catch your mistakes.",
+  lambda c: (max_desk(c, face="stressed", x=700, items=("papers",)), clock(c, (1450, 380), 110, 11, 55), label(c, (1450, 620), "No time to check", fill="rose")))
 V.chapter("Recap & final thoughts")
 # =====================================================================
 s("Let's recap.",
@@ -482,6 +498,14 @@ def rope_scene(c, winner=None):
     c.stroke([(960 + off, 600), (960 + off, 690)], 8, "red")
     if winner:
         effects(c, "motion", (1200, 640))
+
+
+def paper_scroll(c, xy, text):
+    x, y = xy
+    c.rect((x - 260, y - 200, x + 260, y + 200), fill="cream", outline=INK, w=6, r=10)
+    for sy in (-1, 1):
+        c.rect((x - 290, y + sy * 200 - 22, x + 290, y + sy * 200 + 22), fill="peach", outline=INK, w=5, r=22)
+    c.text((x, y), text, 56, "hand", maxw=440)
 
 
 def moon(c, xy, r=80):

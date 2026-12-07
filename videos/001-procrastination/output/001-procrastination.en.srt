@@ -1,1723 +1,1723 @@
 1
-00:00:00,350 --> 00:00:01,027
+00:00:00,350 --> 00:00:00,967
 It's 11 PM.
 
 2
-00:00:01,027 --> 00:00:03,305
+00:00:00,967 --> 00:00:03,042
 You have a deadline tomorrow morning.
 
 3
-00:00:03,305 --> 00:00:05,522
+00:00:03,042 --> 00:00:05,062
 You've known about it for two weeks.
 
 4
-00:00:05,799 --> 00:00:08,190
+00:00:05,333 --> 00:00:07,599
 And instead of working on it, you just watched
 
 5
-00:00:08,190 --> 00:00:10,736
+00:00:07,599 --> 00:00:10,012
 a forty-minute video about how they make pencils.
 
 6
-00:00:11,033 --> 00:00:11,983
+00:00:10,300 --> 00:00:11,158
 You're not stupid.
 
 7
-00:00:11,983 --> 00:00:14,200
+00:00:11,158 --> 00:00:13,161
 You know exactly what you should be doing.
 
 8
-00:00:14,200 --> 00:00:15,467
+00:00:13,161 --> 00:00:14,306
 So why can't you just...
 
 9
-00:00:15,467 --> 00:00:15,784
+00:00:14,306 --> 00:00:14,592
 start?
 
 10
-00:00:16,066 --> 00:00:18,822
+00:00:14,866 --> 00:00:17,389
 Most people blame it on laziness, or bad time
 
 11
-00:00:18,822 --> 00:00:20,965
+00:00:17,389 --> 00:00:19,351
 management, or a lack of willpower.
 
 12
-00:00:21,233 --> 00:00:23,738
+00:00:19,633 --> 00:00:21,828
 But decades of psychology research point to
 
 13
-00:00:23,738 --> 00:00:25,195
+00:00:21,828 --> 00:00:23,104
 something very different.
 
 14
-00:00:25,466 --> 00:00:27,921
+00:00:23,399 --> 00:00:25,559
 Procrastination isn't a time problem.
 
 15
-00:00:27,921 --> 00:00:29,513
+00:00:25,559 --> 00:00:26,960
 It's an emotion problem.
 
 16
-00:00:29,800 --> 00:00:32,111
+00:00:27,233 --> 00:00:29,349
 In this video, we'll look at what's actually
 
 17
-00:00:32,111 --> 00:00:34,844
+00:00:29,349 --> 00:00:31,849
 happening inside your brain when you put things off,
 
 18
-00:00:35,133 --> 00:00:37,501
+00:00:32,133 --> 00:00:34,380
 why your brain treats your future self like a
 
 19
-00:00:37,501 --> 00:00:38,448
+00:00:34,380 --> 00:00:35,279
 complete stranger,
 
 20
-00:00:38,733 --> 00:00:41,607
+00:00:35,566 --> 00:00:38,303
 and the science-backed strategies that actually help
 
 21
-00:00:41,607 --> 00:00:42,713
+00:00:38,303 --> 00:00:39,356
 you get things done.
 
 22
-00:00:42,713 --> 00:00:44,758
+00:00:39,356 --> 00:00:41,303
 Some of them are surprisingly simple.
 
 23
-00:00:45,033 --> 00:00:47,909
+00:00:41,599 --> 00:00:44,298
 And stick around for strategy number one, because
 
 24
-00:00:47,909 --> 00:00:50,669
+00:00:44,298 --> 00:00:46,886
 it's the exact opposite of what most people do,
 
 25
-00:00:50,669 --> 00:00:53,428
+00:00:46,886 --> 00:00:49,475
 and it's backed by a surprisingly clever study.
 
 26
-00:00:53,699 --> 00:00:56,581
+00:00:49,766 --> 00:00:52,187
 So, let's meet the real reason you procrastinate.
 
 27
-00:00:56,866 --> 00:00:57,477
+00:00:52,466 --> 00:00:52,923
 Part one.
 
 28
-00:00:57,477 --> 00:00:58,698
+00:00:52,923 --> 00:00:53,836
 It's not laziness.
 
 29
-00:00:59,299 --> 00:01:00,903
+00:00:54,433 --> 00:00:55,929
 Here's a simple question.
 
 30
-00:01:00,903 --> 00:01:03,790
+00:00:55,929 --> 00:00:58,622
 If procrastination were just laziness, why do
 
 31
-00:01:03,790 --> 00:01:06,868
+00:00:58,622 --> 00:01:01,495
 procrastinators often work so hard on everything
 
 32
-00:01:06,868 --> 00:01:09,306
+00:01:01,495 --> 00:01:03,769
 except the one thing they're avoiding?
 
 33
-00:01:09,599 --> 00:01:12,551
+00:01:04,033 --> 00:01:06,804
 Suddenly, cleaning the kitchen looks fascinating.
 
 34
-00:01:12,551 --> 00:01:15,020
+00:01:06,804 --> 00:01:09,123
 Organizing your sock drawer feels urgent.
 
 35
-00:01:15,299 --> 00:01:16,857
+00:01:09,399 --> 00:01:10,848
 Lazy people don't do that.
 
 36
-00:01:16,857 --> 00:01:18,954
+00:01:10,848 --> 00:01:12,797
 Lazy people just don't do anything.
 
 37
-00:01:19,233 --> 00:01:21,677
+00:01:13,066 --> 00:01:15,302
 Psychologist Tim Pychyl, who has studied
 
 38
-00:01:21,677 --> 00:01:24,305
+00:01:15,302 --> 00:01:17,705
 procrastination for over twenty-five years,
 
 39
-00:01:24,305 --> 00:01:26,138
+00:01:17,705 --> 00:01:19,382
 describes it very differently.
 
 40
-00:01:26,433 --> 00:01:29,606
+00:01:19,666 --> 00:01:22,514
 Procrastination, he says, is the voluntary delay of
 
 41
-00:01:29,606 --> 00:01:32,717
+00:01:22,514 --> 00:01:25,305
 an intended action, despite knowing that you'll be
 
 42
-00:01:32,717 --> 00:01:34,211
+00:01:25,305 --> 00:01:26,645
 worse off for the delay.
 
 43
-00:01:34,500 --> 00:01:35,527
+00:01:26,933 --> 00:01:27,848
 Notice the key part.
 
 44
-00:01:35,527 --> 00:01:37,018
+00:01:27,848 --> 00:01:29,174
 You know you'll be worse off.
 
 45
-00:01:37,018 --> 00:01:38,097
+00:01:29,174 --> 00:01:30,134
 And you do it anyway.
 
 46
-00:01:38,366 --> 00:01:41,208
+00:01:30,399 --> 00:01:33,051
 That's what makes procrastination so strange.
 
 47
-00:01:41,208 --> 00:01:43,166
+00:01:33,051 --> 00:01:34,877
 It's not a lack of information.
 
 48
-00:01:43,166 --> 00:01:44,997
+00:01:34,877 --> 00:01:36,585
 It's a kind of self-sabotage.
 
 49
-00:01:45,266 --> 00:01:46,321
+00:01:36,866 --> 00:01:37,820
 So what's going on?
 
 50
-00:01:46,321 --> 00:01:49,152
+00:01:37,820 --> 00:01:40,382
 The answer researchers keep coming back to is mood.
 
 51
-00:01:49,433 --> 00:01:52,166
+00:01:40,666 --> 00:01:43,274
 When you think about a task that feels boring,
 
 52
-00:01:52,166 --> 00:01:55,136
+00:01:43,274 --> 00:01:46,109
 confusing, or threatening, it creates a small wave
 
 53
-00:01:55,136 --> 00:01:56,324
+00:01:46,109 --> 00:01:47,243
 of negative emotion.
 
 54
-00:01:56,600 --> 00:01:58,906
+00:01:47,533 --> 00:01:49,781
 Maybe it's anxiety about doing it badly.
 
 55
-00:01:58,906 --> 00:02:00,002
+00:01:49,781 --> 00:01:50,848
 Maybe it's boredom.
 
 56
-00:02:00,002 --> 00:02:02,886
+00:01:50,848 --> 00:01:53,658
 Maybe it's that heavy feeling of not knowing where
 
 57
-00:02:02,886 --> 00:02:03,405
+00:01:53,658 --> 00:01:54,164
 to begin.
 
 58
-00:02:03,700 --> 00:02:05,962
+00:01:54,433 --> 00:01:56,537
 And your brain has a very quick fix for
 
 59
-00:02:05,962 --> 00:02:06,948
+00:01:56,537 --> 00:01:57,454
 that bad feeling.
 
 60
-00:02:06,948 --> 00:02:09,384
+00:01:57,454 --> 00:01:59,719
 Avoid the task, and the feeling goes away.
 
 61
-00:02:09,666 --> 00:02:12,239
+00:01:59,999 --> 00:02:02,313
 Open your phone, scroll for a bit, and instantly
 
 62
-00:02:12,239 --> 00:02:13,097
+00:02:02,313 --> 00:02:03,085
 you feel better.
 
 63
-00:02:13,366 --> 00:02:16,446
+00:02:03,366 --> 00:02:06,159
 Researchers Fuschia Sirois and Tim Pychyl call this
 
 64
-00:02:16,446 --> 00:02:17,834
+00:02:06,159 --> 00:02:07,418
 short-term mood repair.
 
 65
-00:02:17,834 --> 00:02:20,793
+00:02:07,418 --> 00:02:10,102
 You're trading your future well-being for a quick
 
 66
-00:02:20,793 --> 00:02:22,242
+00:02:10,102 --> 00:02:11,416
 hit of relief right now.
 
 67
-00:02:22,533 --> 00:02:25,099
+00:02:11,699 --> 00:02:14,077
 And here's the trap: that relief rewards the
 
 68
-00:02:25,099 --> 00:02:25,682
+00:02:14,077 --> 00:02:14,617
 avoidance.
 
 69
-00:02:25,682 --> 00:02:28,540
+00:02:14,617 --> 00:02:17,265
 Your brain learns that running away from the task
 
 70
-00:02:28,540 --> 00:02:29,182
+00:02:17,265 --> 00:02:17,860
 feels good.
 
 71
-00:02:29,466 --> 00:02:31,740
+00:02:18,133 --> 00:02:20,275
 So the next time you face that task, the
 
 72
-00:02:31,740 --> 00:02:33,673
+00:02:20,275 --> 00:02:22,095
 urge to avoid it is even stronger.
 
 73
-00:02:33,966 --> 00:02:36,771
+00:02:22,366 --> 00:02:25,040
 This is also why perfectionists are often big
 
 74
-00:02:36,771 --> 00:02:37,768
+00:02:25,040 --> 00:02:25,990
 procrastinators.
 
 75
-00:02:37,768 --> 00:02:40,823
+00:02:25,990 --> 00:02:28,901
 If anything less than perfect feels like failure,
 
 76
-00:02:40,823 --> 00:02:42,879
+00:02:28,901 --> 00:02:30,862
 then every task carries a threat.
 
 77
-00:02:43,166 --> 00:02:46,015
+00:02:31,133 --> 00:02:33,728
 And as long as you never really start, nobody
 
 78
-00:02:46,015 --> 00:02:47,345
+00:02:33,728 --> 00:02:34,940
 can judge the result.
 
 79
-00:02:47,345 --> 00:02:48,168
+00:02:34,940 --> 00:02:35,690
 Not even you.
 
 80
-00:02:48,168 --> 00:02:50,257
+00:02:35,690 --> 00:02:37,593
 Procrastination becomes a shield.
 
 81
-00:02:50,533 --> 00:02:52,958
+00:02:37,866 --> 00:02:40,026
 It's a lot easier to tell yourself 'I could
 
 82
-00:02:52,958 --> 00:02:55,327
+00:02:40,026 --> 00:02:42,136
 have done great if I'd had more time' than
 
 83
-00:02:55,327 --> 00:02:57,583
+00:02:42,136 --> 00:02:44,145
 to try your best and risk finding out it
 
 84
-00:02:57,583 --> 00:02:58,373
+00:02:44,145 --> 00:02:44,848
 wasn't enough.
 
 85
-00:02:58,666 --> 00:03:01,926
+00:02:45,133 --> 00:02:48,130
 In other words, procrastination is not a character
 
 86
-00:03:01,926 --> 00:03:02,252
+00:02:48,130 --> 00:02:48,430
 flaw.
 
 87
-00:03:02,252 --> 00:03:04,469
+00:02:48,430 --> 00:02:50,468
 It's an emotional coping strategy.
 
 88
-00:03:04,469 --> 00:03:06,555
+00:02:50,468 --> 00:02:52,387
 A bad one, but a very human one.
 
 89
-00:03:06,833 --> 00:03:07,376
+00:02:52,666 --> 00:02:53,118
 Part two.
 
 90
-00:03:07,376 --> 00:03:09,367
+00:02:53,118 --> 00:02:54,777
 The tug of war inside your brain.
 
 91
-00:03:09,966 --> 00:03:12,950
+00:02:55,366 --> 00:02:58,238
 To understand why that quick escape is so tempting,
 
 92
-00:03:12,950 --> 00:03:15,466
+00:02:58,238 --> 00:03:00,660
 it helps to picture your brain as two teams
 
 93
-00:03:15,466 --> 00:03:16,929
+00:03:00,660 --> 00:03:02,068
 pulling on the same rope.
 
 94
-00:03:17,199 --> 00:03:19,877
+00:03:02,333 --> 00:03:04,668
 This is a simplified picture, but it's a useful
 
 95
-00:03:19,877 --> 00:03:20,104
+00:03:04,668 --> 00:03:04,866
 one.
 
 96
-00:03:20,399 --> 00:03:23,031
+00:03:05,133 --> 00:03:07,551
 On one side, you have the older, faster parts
 
 97
-00:03:23,031 --> 00:03:25,720
+00:03:07,551 --> 00:03:10,022
 of your brain, often called the limbic system.
 
 98
-00:03:25,720 --> 00:03:28,059
+00:03:10,022 --> 00:03:12,171
 They care about one thing: how do I feel
 
 99
-00:03:28,059 --> 00:03:28,644
+00:03:12,171 --> 00:03:12,709
 right now?
 
 100
-00:03:28,933 --> 00:03:29,996
+00:03:13,000 --> 00:03:13,970
 Is this pleasant?
 
 101
-00:03:29,996 --> 00:03:31,247
+00:03:13,970 --> 00:03:15,112
 Is this threatening?
 
 102
-00:03:31,247 --> 00:03:32,248
+00:03:15,112 --> 00:03:16,025
 Can I escape it?
 
 103
-00:03:32,248 --> 00:03:35,376
+00:03:16,025 --> 00:03:18,880
 These reactions are automatic and incredibly fast.
 
 104
-00:03:35,666 --> 00:03:38,616
+00:03:19,166 --> 00:03:21,893
 On the other side, you have the prefrontal cortex,
 
 105
-00:03:38,616 --> 00:03:40,740
+00:03:21,893 --> 00:03:23,857
 the area right behind your forehead.
 
 106
-00:03:40,740 --> 00:03:43,158
+00:03:23,857 --> 00:03:26,093
 It handles planning, long-term goals, and
 
 107
-00:03:43,158 --> 00:03:43,925
+00:03:26,093 --> 00:03:26,803
 self-control.
 
 108
-00:03:44,199 --> 00:03:46,439
+00:03:27,066 --> 00:03:29,136
 It's the part of you that knows the essay
 
 109
-00:03:46,439 --> 00:03:48,734
+00:03:29,136 --> 00:03:31,255
 matters, that the gym is good for you, and
 
 110
-00:03:48,734 --> 00:03:50,537
+00:03:31,255 --> 00:03:32,921
 that taxes don't file themselves.
 
 111
-00:03:50,833 --> 00:03:52,230
+00:03:33,199 --> 00:03:34,453
 But here's the problem.
 
 112
-00:03:52,230 --> 00:03:55,146
+00:03:34,453 --> 00:03:37,069
 The prefrontal cortex is slow, effortful, and it
 
 113
-00:03:55,146 --> 00:03:55,814
+00:03:37,069 --> 00:03:37,669
 gets tired.
 
 114
-00:03:56,099 --> 00:03:58,991
+00:03:37,933 --> 00:03:40,745
 When you're stressed, exhausted, or hungry, it loses
 
 115
-00:03:58,991 --> 00:03:59,992
+00:03:40,745 --> 00:03:41,718
 a lot of its grip.
 
 116
-00:04:00,266 --> 00:04:03,296
+00:03:41,999 --> 00:03:44,772
 And the feelings team is always there, always fast,
 
 117
-00:04:03,296 --> 00:04:04,901
+00:03:44,772 --> 00:03:46,240
 always offering a shortcut.
 
 118
-00:04:05,166 --> 00:04:08,235
+00:03:46,533 --> 00:03:49,289
 And modern life makes this fight brutally unfair.
 
 119
-00:04:08,235 --> 00:04:11,116
+00:03:49,289 --> 00:03:51,876
 Your phone is designed by some of the smartest
 
 120
-00:04:11,116 --> 00:04:13,496
+00:03:51,876 --> 00:03:54,013
 people on the planet to be as easy and
 
 121
-00:04:13,496 --> 00:04:15,562
+00:03:54,013 --> 00:03:55,869
 rewarding to pick up as possible.
 
 122
-00:04:15,833 --> 00:04:18,266
+00:03:56,133 --> 00:03:58,369
 Every swipe might bring something new.
 
 123
-00:04:18,266 --> 00:04:20,378
+00:03:58,369 --> 00:04:00,311
 A message, a like, a funny video.
 
 124
-00:04:20,378 --> 00:04:23,643
+00:04:00,311 --> 00:04:03,313
 Psychologists call this a variable reward, the same
 
 125
-00:04:23,643 --> 00:04:26,845
+00:04:03,313 --> 00:04:06,256
 principle that makes slot machines so hard to walk
 
 126
-00:04:26,845 --> 00:04:27,485
+00:04:06,256 --> 00:04:06,844
 away from.
 
 127
-00:04:27,766 --> 00:04:30,233
+00:04:07,133 --> 00:04:09,262
 Compared to that, a spreadsheet doesn't stand a
 
 128
-00:04:30,233 --> 00:04:30,601
+00:04:09,262 --> 00:04:09,579
 chance.
 
 129
-00:04:30,866 --> 00:04:33,945
+00:04:09,866 --> 00:04:12,896
 This is also why procrastination feels so irrational
 
 130
-00:04:33,945 --> 00:04:34,892
+00:04:12,896 --> 00:04:13,828
 from the inside.
 
 131
-00:04:34,892 --> 00:04:36,905
+00:04:13,828 --> 00:04:15,808
 You genuinely want to do the task.
 
 132
-00:04:36,905 --> 00:04:39,629
+00:04:15,808 --> 00:04:18,488
 But wanting isn't the same as feeling like it.
 
 133
-00:04:39,899 --> 00:04:42,064
+00:04:18,766 --> 00:04:20,522
 And in the moment, feelings usually win.
 
 134
-00:04:42,333 --> 00:04:42,978
+00:04:20,799 --> 00:04:21,372
 Part three.
 
 135
-00:04:42,978 --> 00:04:44,796
+00:04:21,372 --> 00:04:22,987
 Your future self is a stranger.
 
 136
-00:04:45,399 --> 00:04:47,522
+00:04:23,599 --> 00:04:25,565
 When you put something off, who exactly do you
 
 137
-00:04:47,522 --> 00:04:48,952
+00:04:25,565 --> 00:04:26,890
 think is going to deal with it?
 
 138
-00:04:49,233 --> 00:04:49,918
+00:04:27,166 --> 00:04:27,770
 Future you.
 
 139
-00:04:49,918 --> 00:04:50,727
+00:04:27,770 --> 00:04:28,484
 Tomorrow-you.
 
 140
-00:04:50,727 --> 00:04:51,412
+00:04:28,484 --> 00:04:29,088
 Monday-you.
 
 141
-00:04:51,412 --> 00:04:54,651
+00:04:29,088 --> 00:04:31,943
 That person, we assume, will be more motivated, more
 
 142
-00:04:54,651 --> 00:04:56,519
+00:04:31,943 --> 00:04:33,591
 organized, and full of energy.
 
 143
-00:04:56,799 --> 00:04:58,362
+00:04:33,866 --> 00:04:35,271
 Here's what's fascinating.
 
 144
-00:04:58,362 --> 00:05:00,886
+00:04:35,271 --> 00:04:37,540
 In a brain-imaging study, psychologist Hal
 
 145
-00:05:00,886 --> 00:05:03,951
+00:04:37,540 --> 00:04:40,295
 Hershfield and his colleagues asked people to think
 
 146
-00:05:03,951 --> 00:05:07,076
+00:04:40,295 --> 00:04:43,104
 about themselves now, themselves ten years from now,
 
 147
-00:05:07,076 --> 00:05:08,098
+00:04:43,104 --> 00:04:44,022
 and other people.
 
 148
-00:05:08,366 --> 00:05:11,048
+00:04:44,299 --> 00:04:46,740
 When people thought about their future selves, their
 
 149
-00:05:11,048 --> 00:05:13,420
+00:04:46,740 --> 00:04:48,898
 brain activity looked less like thinking about
 
 150
-00:05:13,420 --> 00:05:16,102
+00:04:48,898 --> 00:04:51,338
 themselves, and more like thinking about a stranger.
 
 151
-00:05:16,366 --> 00:05:17,905
+00:04:51,633 --> 00:04:53,044
 Think about what that means.
 
 152
-00:05:17,905 --> 00:05:20,544
+00:04:53,044 --> 00:04:55,464
 When you procrastinate, you're basically handing
 
 153
-00:05:20,544 --> 00:05:22,192
+00:04:55,464 --> 00:04:56,977
 your problems to someone else.
 
 154
-00:05:22,192 --> 00:05:24,446
+00:04:56,977 --> 00:04:59,044
 Someone you don't feel very connected to.
 
 155
-00:05:24,733 --> 00:05:26,937
+00:04:59,333 --> 00:05:01,299
 And it's easy to dump work on a stranger.
 
 156
-00:05:27,233 --> 00:05:29,894
+00:05:01,566 --> 00:05:03,980
 In other studies, Hershfield showed people
 
 157
-00:05:29,894 --> 00:05:33,188
+00:05:03,980 --> 00:05:06,969
 realistic, age-progressed images of their own faces.
 
 158
-00:05:33,188 --> 00:05:36,483
+00:05:06,969 --> 00:05:09,957
 After seeing their older selves, people chose to put
 
 159
-00:05:36,483 --> 00:05:38,700
+00:05:09,957 --> 00:05:11,969
 more money into retirement savings.
 
 160
-00:05:38,966 --> 00:05:41,345
+00:05:12,233 --> 00:05:14,432
 When future you feels real and close, you treat
 
 161
-00:05:41,345 --> 00:05:41,953
+00:05:14,432 --> 00:05:14,993
 them better.
 
 162
-00:05:42,233 --> 00:05:44,730
+00:05:15,266 --> 00:05:17,620
 Which means one of the best weapons against
 
 163
-00:05:44,730 --> 00:05:47,576
+00:05:17,620 --> 00:05:20,302
 procrastination is simply making your future self
 
 164
-00:05:47,576 --> 00:05:48,506
+00:05:20,302 --> 00:05:21,177
 feel more vivid.
 
 165
-00:05:48,506 --> 00:05:49,900
+00:05:21,177 --> 00:05:22,491
 We'll come back to that.
 
 166
-00:05:50,166 --> 00:05:50,806
+00:05:22,766 --> 00:05:23,326
 Part four.
 
 167
-00:05:50,806 --> 00:05:52,661
+00:05:23,326 --> 00:05:24,948
 The procrastination equation.
 
 168
-00:05:53,266 --> 00:05:56,092
+00:05:25,533 --> 00:05:28,198
 Psychologist Piers Steel reviewed hundreds of
 
 169
-00:05:56,092 --> 00:05:59,358
+00:05:28,198 --> 00:05:31,278
 studies on procrastination and summed up what drives
 
 170
-00:05:59,358 --> 00:06:00,803
+00:05:31,278 --> 00:05:32,641
 it in a single formula.
 
 171
-00:06:01,066 --> 00:06:03,208
+00:05:32,933 --> 00:05:34,875
 It's called Temporal Motivation Theory.
 
 172
-00:06:03,208 --> 00:06:05,460
+00:05:34,875 --> 00:05:36,916
 Don't worry, it's simpler than it sounds.
 
 173
-00:06:05,733 --> 00:06:08,773
+00:05:37,199 --> 00:05:39,973
 Your motivation to do a task equals how confident
 
 174
-00:06:08,773 --> 00:06:11,690
+00:05:39,973 --> 00:05:42,633
 you are that you'll succeed, times how much you
 
 175
-00:06:11,690 --> 00:06:14,606
+00:05:42,633 --> 00:05:45,292
 value the reward, divided by your impulsiveness
 
 176
-00:06:14,606 --> 00:06:17,212
+00:05:45,292 --> 00:05:47,669
 times the delay before you get the reward.
 
 177
-00:06:17,499 --> 00:06:18,905
+00:05:47,933 --> 00:05:49,178
 Let's break that down.
 
 178
-00:06:18,905 --> 00:06:20,757
+00:05:49,178 --> 00:05:50,820
 On top: expectancy and value.
 
 179
-00:06:20,757 --> 00:06:23,121
+00:05:50,820 --> 00:05:52,915
 If you believe you can do it, and the
 
 180
-00:06:23,121 --> 00:06:25,803
+00:05:52,915 --> 00:05:55,293
 reward matters to you, motivation goes up.
 
 181
-00:06:26,099 --> 00:06:28,626
+00:05:55,566 --> 00:05:57,874
 On the bottom: impulsiveness and delay.
 
 182
-00:06:28,626 --> 00:06:31,866
+00:05:57,874 --> 00:06:00,832
 If you're easily distracted, and the reward is far
 
 183
-00:06:31,866 --> 00:06:33,356
+00:06:00,832 --> 00:06:02,193
 away, motivation drops.
 
 184
-00:06:33,633 --> 00:06:35,252
+00:06:02,466 --> 00:06:03,941
 Delay is the sneaky one.
 
 185
-00:06:35,252 --> 00:06:38,085
+00:06:03,941 --> 00:06:06,521
 A reward in three months barely registers.
 
 186
-00:06:38,085 --> 00:06:41,391
+00:06:06,521 --> 00:06:09,531
 A reward in three seconds is almost irresistible.
 
 187
-00:06:41,666 --> 00:06:44,589
+00:06:09,799 --> 00:06:12,553
 This is exactly why the night before a deadline,
 
 188
-00:06:44,589 --> 00:06:47,208
+00:06:12,553 --> 00:06:15,020
 you suddenly become a productivity machine.
 
 189
-00:06:47,208 --> 00:06:50,375
+00:06:15,020 --> 00:06:18,003
 The delay shrinks to zero, and motivation shoots up.
 
 190
-00:06:50,666 --> 00:06:53,726
+00:06:18,299 --> 00:06:21,157
 There's another sneaky bias at play here, called the
 
 191
-00:06:53,726 --> 00:06:54,727
+00:06:21,157 --> 00:06:22,092
 planning fallacy.
 
 192
-00:06:54,727 --> 00:06:57,669
+00:06:22,092 --> 00:06:24,840
 We consistently underestimate how long things will
 
 193
-00:06:57,669 --> 00:07:00,671
+00:06:24,840 --> 00:06:27,643
 take, even when we've been wrong many times before.
 
 194
-00:07:00,966 --> 00:07:03,860
+00:06:27,933 --> 00:06:30,590
 In one well-known study, students predicted when
 
 195
-00:07:03,860 --> 00:07:05,488
+00:06:30,590 --> 00:06:32,085
 they'd finish their thesis.
 
 196
-00:07:05,488 --> 00:07:08,382
+00:06:32,085 --> 00:06:34,743
 Their average best guess was about a month away.
 
 197
-00:07:08,382 --> 00:07:11,095
+00:06:34,743 --> 00:06:37,234
 Fewer than a third actually finished in time.
 
 198
-00:07:11,366 --> 00:07:13,675
+00:06:37,499 --> 00:06:39,629
 So 'I've got plenty of time' feels true right
 
 199
-00:07:13,675 --> 00:07:15,061
+00:06:39,629 --> 00:06:40,907
 up until it suddenly isn't.
 
 200
-00:07:15,333 --> 00:07:18,076
+00:06:41,199 --> 00:06:43,742
 It's also why procrastination is so common.
 
 201
-00:07:18,076 --> 00:07:21,137
+00:06:43,742 --> 00:06:46,579
 Studies suggest that up to eighty to ninety-five
 
 202
-00:07:21,137 --> 00:07:24,071
+00:06:46,579 --> 00:06:49,299
 percent of college students procrastinate, and
 
 203
-00:07:24,071 --> 00:07:26,431
+00:06:49,299 --> 00:06:51,486
 around one in five adults are chronic
 
 204
-00:07:26,431 --> 00:07:27,452
+00:06:51,486 --> 00:06:52,432
 procrastinators.
 
 205
-00:07:27,733 --> 00:07:29,134
+00:06:52,699 --> 00:06:53,883
 You're definitely not alone.
 
 206
-00:07:29,399 --> 00:07:32,462
+00:06:54,166 --> 00:06:57,069
 The good news is that the equation also tells
 
 207
-00:07:32,462 --> 00:07:34,027
+00:06:57,069 --> 00:06:58,553
 us exactly what to fix.
 
 208
-00:07:34,027 --> 00:07:35,388
+00:06:58,553 --> 00:06:59,843
 Increase confidence.
 
 209
-00:07:35,388 --> 00:07:36,408
+00:06:59,843 --> 00:07:00,810
 Increase value.
 
 210
-00:07:36,408 --> 00:07:37,838
+00:07:00,810 --> 00:07:02,165
 Reduce impulsiveness.
 
 211
-00:07:37,838 --> 00:07:38,994
+00:07:02,165 --> 00:07:03,261
 Shrink the delay.
 
 212
-00:07:39,266 --> 00:07:39,914
+00:07:03,533 --> 00:07:04,070
 Part five.
 
 213
-00:07:39,914 --> 00:07:41,145
+00:07:04,070 --> 00:07:05,090
 The seven triggers.
 
 214
-00:07:41,733 --> 00:07:44,099
+00:07:05,699 --> 00:07:07,913
 Not every task makes us procrastinate.
 
 215
-00:07:44,099 --> 00:07:47,338
+00:07:07,913 --> 00:07:10,941
 According to Pychyl, there are seven characteristics
 
 216
-00:07:47,338 --> 00:07:49,767
+00:07:10,941 --> 00:07:13,212
 that make a task much more likely to be
 
 217
-00:07:49,767 --> 00:07:50,265
+00:07:13,212 --> 00:07:13,678
 avoided.
 
 218
-00:07:50,533 --> 00:07:53,320
+00:07:13,966 --> 00:07:16,329
 We avoid tasks that are boring, frustrating, or
 
 219
-00:07:53,320 --> 00:07:53,914
+00:07:16,329 --> 00:07:16,832
 difficult.
 
 220
-00:07:54,199 --> 00:07:57,138
+00:07:17,099 --> 00:07:19,824
 We avoid tasks that are ambiguous, where we're not
 
 221
-00:07:57,138 --> 00:07:59,901
+00:07:19,824 --> 00:07:22,385
 quite sure what we're supposed to do, and tasks
 
 222
-00:07:59,901 --> 00:08:02,722
+00:07:22,385 --> 00:07:25,000
 that are unstructured, with no clear first step.
 
 223
-00:08:03,000 --> 00:08:05,309
+00:07:25,266 --> 00:07:27,434
 And we avoid tasks that aren't rewarding in
 
 224
-00:08:05,309 --> 00:08:07,565
+00:07:27,434 --> 00:07:29,551
 themselves, or that lack personal meaning.
 
 225
-00:08:07,833 --> 00:08:10,584
+00:07:29,833 --> 00:07:32,475
 Now think about the task you're avoiding right now.
 
 226
-00:08:10,584 --> 00:08:12,095
+00:07:32,475 --> 00:07:33,926
 How many boxes does it tick?
 
 227
-00:08:12,366 --> 00:08:13,280
+00:07:34,199 --> 00:07:35,023
 Probably a lot.
 
 228
-00:08:13,280 --> 00:08:16,143
+00:07:35,023 --> 00:07:37,603
 Something like 'write the report' is difficult,
 
 229
-00:08:16,143 --> 00:08:18,762
+00:07:37,603 --> 00:07:39,964
 unclear, and has no obvious starting point.
 
 230
-00:08:18,762 --> 00:08:21,198
+00:07:39,964 --> 00:07:42,160
 It's practically designed to be avoided.
 
 231
-00:08:21,466 --> 00:08:23,940
+00:07:42,433 --> 00:07:44,706
 The fix is often not to try harder, but
 
 232
-00:08:23,940 --> 00:08:26,730
+00:07:44,706 --> 00:07:47,270
 to change the task itself, so it ticks fewer
 
 233
-00:08:26,730 --> 00:08:27,111
+00:07:47,270 --> 00:07:47,620
 boxes.
 
 234
-00:08:27,111 --> 00:08:29,457
+00:07:47,620 --> 00:07:49,776
 We'll get to exactly how in a moment.
 
 235
-00:08:29,733 --> 00:08:30,275
+00:07:50,066 --> 00:07:50,519
 Part six.
 
 236
-00:08:30,275 --> 00:08:32,444
+00:07:50,519 --> 00:07:52,332
 The real cost of putting things off.
 
 237
-00:08:33,033 --> 00:08:35,713
+00:07:52,933 --> 00:07:55,367
 You might think procrastination is harmless.
 
 238
-00:08:35,713 --> 00:08:38,699
+00:07:55,367 --> 00:07:58,079
 After all, the work usually gets done eventually.
 
 239
-00:08:38,966 --> 00:08:41,942
+00:07:58,366 --> 00:08:01,154
 But in a classic study, psychologists Dianne Tice
 
 240
-00:08:41,942 --> 00:08:45,039
+00:08:01,154 --> 00:08:04,055
 and Roy Baumeister followed college students across
 
 241
-00:08:45,039 --> 00:08:45,708
+00:08:04,055 --> 00:08:04,681
 a semester.
 
 242
-00:08:45,999 --> 00:08:48,985
+00:08:04,966 --> 00:08:07,793
 Early on, the procrastinators were actually doing
 
 243
-00:08:48,985 --> 00:08:49,350
+00:08:07,793 --> 00:08:08,139
 great.
 
 244
-00:08:49,350 --> 00:08:51,726
+00:08:08,139 --> 00:08:10,388
 Less stress, fewer symptoms of illness.
 
 245
-00:08:51,726 --> 00:08:53,554
+00:08:10,388 --> 00:08:12,119
 They were enjoying themselves.
 
 246
-00:08:53,833 --> 00:08:56,588
+00:08:12,399 --> 00:08:14,967
 But by the end of the semester, everything flipped.
 
 247
-00:08:56,588 --> 00:08:59,396
+00:08:14,967 --> 00:08:17,585
 They had more stress, more illness, and lower grades
 
 248
-00:08:59,396 --> 00:09:01,341
+00:08:17,585 --> 00:08:19,398
 than the students who started early.
 
 249
-00:09:01,633 --> 00:09:04,314
+00:08:19,666 --> 00:08:22,023
 Procrastination doesn't remove the stress.
 
 250
-00:09:04,314 --> 00:09:07,188
+00:08:22,023 --> 00:08:24,547
 It just delays it, and usually adds interest.
 
 251
-00:09:07,466 --> 00:09:10,775
+00:08:24,833 --> 00:08:27,789
 Other research by Fuschia Sirois has linked chronic
 
 252
-00:09:10,775 --> 00:09:14,149
+00:08:27,789 --> 00:08:30,803
 procrastination with higher stress, worse sleep, and
 
 253
-00:09:14,149 --> 00:09:16,874
+00:08:30,803 --> 00:08:33,237
 even a higher risk of health problems like
 
 254
-00:09:16,874 --> 00:09:19,859
+00:08:33,237 --> 00:08:35,904
 hypertension and heart disease, partly because
 
 255
-00:09:19,859 --> 00:09:22,844
+00:08:35,904 --> 00:08:38,570
 procrastinators also tend to delay things like
 
 256
-00:09:22,844 --> 00:09:24,726
+00:08:38,570 --> 00:08:40,251
 doctor's visits and exercise.
 
 257
-00:09:24,999 --> 00:09:27,731
+00:08:40,533 --> 00:08:43,173
 There's even a modern version that steals your
 
 258
-00:09:27,731 --> 00:09:28,087
+00:08:43,173 --> 00:08:43,518
 sleep.
 
 259
-00:09:28,087 --> 00:09:30,699
+00:08:43,518 --> 00:08:46,044
 Researchers call it bedtime procrastination.
 
 260
-00:09:30,966 --> 00:09:33,834
+00:08:46,333 --> 00:08:48,857
 You're exhausted, you know you should sleep, but you
 
 261
-00:09:33,834 --> 00:09:36,701
+00:08:48,857 --> 00:08:51,381
 stay up scrolling anyway, because it's the only time
 
 262
-00:09:36,701 --> 00:09:38,521
+00:08:51,381 --> 00:08:52,983
 of the day that feels like yours.
 
 263
-00:09:38,799 --> 00:09:41,567
+00:08:53,266 --> 00:08:55,831
 And of course, tomorrow you're more tired, your
 
 264
-00:09:41,567 --> 00:09:44,392
+00:08:55,831 --> 00:08:58,450
 prefrontal cortex is weaker, and the whole cycle
 
 265
-00:09:44,392 --> 00:09:45,982
+00:08:58,450 --> 00:08:59,923
 gets even easier to repeat.
 
 266
-00:09:46,266 --> 00:09:48,294
+00:09:00,199 --> 00:09:02,016
 And then there's the emotional cost.
 
 267
-00:09:48,294 --> 00:09:48,857
+00:09:02,016 --> 00:09:02,521
 The guilt.
 
 268
-00:09:48,857 --> 00:09:51,673
+00:09:02,521 --> 00:09:05,044
 That constant background hum of 'I should be doing
 
 269
-00:09:51,673 --> 00:09:52,293
+00:09:05,044 --> 00:09:05,599
 something.'
 
 270
-00:09:52,566 --> 00:09:54,728
+00:09:05,866 --> 00:09:07,804
 Even your free time stops feeling free.
 
 271
-00:09:54,728 --> 00:09:56,169
+00:09:07,804 --> 00:09:09,095
 You're not really resting.
 
 272
-00:09:56,169 --> 00:09:57,222
+00:09:09,095 --> 00:09:10,039
 You're just hiding.
 
 273
-00:09:57,499 --> 00:09:59,809
+00:09:10,333 --> 00:09:12,474
 Which brings us to the most surprising part.
 
 274
-00:09:59,809 --> 00:10:01,698
+00:09:12,474 --> 00:09:14,225
 How do you actually break the cycle?
 
 275
-00:10:01,966 --> 00:10:02,667
+00:09:14,499 --> 00:09:15,109
 Part seven.
 
 276
-00:10:02,667 --> 00:10:04,961
+00:09:15,109 --> 00:09:17,103
 Seven strategies that actually work.
 
 277
-00:10:05,566 --> 00:10:06,806
+00:09:17,699 --> 00:09:18,772
 Strategy number one.
 
 278
-00:10:06,806 --> 00:10:07,860
+00:09:18,772 --> 00:09:19,683
 Forgive yourself.
 
 279
-00:10:07,860 --> 00:10:08,480
+00:09:19,683 --> 00:09:20,219
 Seriously.
 
 280
-00:10:08,766 --> 00:10:10,268
+00:09:20,499 --> 00:09:21,934
 It sounds too soft to work.
 
 281
-00:10:10,268 --> 00:10:12,216
+00:09:21,934 --> 00:09:23,793
 Most of us think we need to be hard
 
 282
-00:10:12,216 --> 00:10:13,718
+00:09:23,793 --> 00:09:25,228
 on ourselves to get moving.
 
 283
-00:10:14,000 --> 00:10:16,966
+00:09:25,499 --> 00:09:28,288
 But in a study at Carleton University, researchers
 
 284
-00:10:16,966 --> 00:10:19,459
+00:09:28,288 --> 00:09:30,631
 tracked students before two midterm exams.
 
 285
-00:10:19,733 --> 00:10:22,232
+00:09:30,899 --> 00:09:33,294
 The students who had forgiven themselves for
 
 286
-00:10:22,232 --> 00:10:24,959
+00:09:33,294 --> 00:09:35,906
 procrastinating on the first exam procrastinated
 
 287
-00:10:24,959 --> 00:10:27,118
+00:09:35,906 --> 00:09:37,974
 less when studying for the second one.
 
 288
-00:10:27,399 --> 00:10:27,651
+00:09:38,266 --> 00:09:38,496
 Why?
 
 289
-00:10:27,651 --> 00:10:30,794
+00:09:38,496 --> 00:09:41,371
 Because guilt and shame are negative emotions, and
 
 290
-00:10:30,794 --> 00:10:34,000
+00:09:41,371 --> 00:09:44,303
 negative emotions are exactly what we try to escape
 
 291
-00:10:34,000 --> 00:10:35,194
+00:09:44,303 --> 00:09:45,395
 by procrastinating.
 
 292
-00:10:35,466 --> 00:10:37,689
+00:09:45,666 --> 00:09:47,711
 Beating yourself up just feeds the loop.
 
 293
-00:10:37,689 --> 00:10:39,134
+00:09:47,711 --> 00:09:49,040
 Self-compassion breaks it.
 
 294
-00:10:39,399 --> 00:10:40,561
+00:09:49,333 --> 00:09:50,359
 Strategy number two.
 
 295
-00:10:40,561 --> 00:10:42,825
+00:09:50,359 --> 00:09:52,361
 Shrink the first step until it's almost
 
 296
-00:10:42,825 --> 00:10:43,580
+00:09:52,361 --> 00:09:53,028
 embarrassing.
 
 297
-00:10:43,866 --> 00:10:46,580
+00:09:53,299 --> 00:09:55,912
 Remember, unstructured and ambiguous tasks are
 
 298
-00:10:46,580 --> 00:10:47,996
+00:09:55,912 --> 00:09:57,276
 procrastination magnets.
 
 299
-00:10:47,996 --> 00:10:50,591
+00:09:57,276 --> 00:09:59,775
 So don't put 'write the essay' on your list.
 
 300
-00:10:50,866 --> 00:10:53,802
+00:10:00,066 --> 00:10:02,696
 Put 'open the document and write one bad sentence.'
 
 301
-00:10:54,066 --> 00:10:55,523
+00:10:02,966 --> 00:10:04,300
 The goal isn't to finish.
 
 302
-00:10:55,523 --> 00:10:58,261
+00:10:04,300 --> 00:10:06,807
 The goal is to start, because starting is where
 
 303
-00:10:58,261 --> 00:11:00,534
+00:10:06,807 --> 00:10:08,888
 most of the emotional resistance lives.
 
 304
-00:11:00,800 --> 00:11:04,051
+00:10:09,166 --> 00:10:12,189
 Once you're moving, things almost always feel easier
 
 305
-00:11:04,051 --> 00:11:05,176
+00:10:12,189 --> 00:10:13,236
 than you expected.
 
 306
-00:11:05,176 --> 00:11:08,177
+00:10:13,236 --> 00:10:16,027
 Most of the dread lives in the anticipation, not
 
 307
-00:11:08,177 --> 00:11:09,365
+00:10:16,027 --> 00:10:17,131
 in the work itself.
 
 308
-00:11:09,633 --> 00:11:12,421
+00:10:17,399 --> 00:10:19,995
 A popular version of this is the five-minute rule.
 
 309
-00:11:12,421 --> 00:11:15,097
+00:10:19,995 --> 00:10:22,486
 Tell yourself you'll work for just five minutes.
 
 310
-00:11:15,097 --> 00:11:16,992
+00:10:22,486 --> 00:10:24,251
 You're allowed to stop after that.
 
 311
-00:11:17,266 --> 00:11:18,761
+00:10:24,533 --> 00:10:25,704
 Usually, you won't want to.
 
 312
-00:11:19,033 --> 00:11:20,455
+00:10:25,999 --> 00:10:27,212
 Strategy number three.
 
 313
-00:11:20,455 --> 00:11:21,619
+00:10:27,212 --> 00:10:28,204
 Use if-then plans.
 
 314
-00:11:21,900 --> 00:11:24,473
+00:10:28,499 --> 00:10:30,862
 Psychologist Peter Gollwitzer calls these
 
 315
-00:11:24,473 --> 00:11:26,105
+00:10:30,862 --> 00:10:32,361
 implementation intentions.
 
 316
-00:11:26,105 --> 00:11:29,054
+00:10:32,361 --> 00:10:35,070
 Instead of a vague goal like 'I'll study more,'
 
 317
-00:11:29,054 --> 00:11:31,565
+00:10:35,070 --> 00:10:37,375
 you decide exactly when, where, and how.
 
 318
-00:11:31,833 --> 00:11:33,783
+00:10:37,666 --> 00:10:39,497
 If it's 7 PM, then I sit at my
 
 319
-00:11:33,783 --> 00:11:35,604
+00:10:39,497 --> 00:10:41,205
 desk and open chapter three.
 
 320
-00:11:35,604 --> 00:11:38,270
+00:10:41,205 --> 00:10:43,707
 If I finish lunch, then I answer that one
 
 321
-00:11:38,270 --> 00:11:38,660
+00:10:43,707 --> 00:10:44,073
 email.
 
 322
-00:11:38,933 --> 00:11:42,317
+00:10:44,366 --> 00:10:47,504
 A large analysis of 94 studies found that if-then
 
 323
-00:11:42,317 --> 00:11:45,493
+00:10:47,504 --> 00:10:50,450
 plans had a medium to large effect on actually
 
 324
-00:11:45,493 --> 00:11:46,529
+00:10:50,450 --> 00:10:51,411
 reaching goals.
 
 325
-00:11:46,800 --> 00:11:49,723
+00:10:51,699 --> 00:10:54,409
 They work because they take the decision out of
 
 326
-00:11:49,723 --> 00:11:50,407
+00:10:54,409 --> 00:10:55,043
 the moment.
 
 327
-00:11:50,407 --> 00:11:53,268
+00:10:55,043 --> 00:10:57,694
 When 7 PM arrives, you're not negotiating with
 
 328
-00:11:53,268 --> 00:11:53,827
+00:10:57,694 --> 00:10:58,213
 yourself.
 
 329
-00:11:53,827 --> 00:11:55,258
+00:10:58,213 --> 00:10:59,539
 You've already decided.
 
 330
-00:11:55,533 --> 00:11:56,759
+00:10:59,833 --> 00:11:00,932
 Strategy number four.
 
 331
-00:11:56,759 --> 00:11:59,211
+00:11:00,932 --> 00:11:03,131
 Make distractions harder, and work easier.
 
 332
-00:11:59,500 --> 00:12:02,176
+00:11:03,399 --> 00:11:05,877
 Your brain is lazy in a very specific way.
 
 333
-00:12:02,176 --> 00:12:04,597
+00:11:05,877 --> 00:11:08,119
 It takes the path of least resistance.
 
 334
-00:12:04,866 --> 00:12:06,802
+00:11:08,399 --> 00:11:10,247
 So put your phone in another room.
 
 335
-00:12:06,802 --> 00:12:09,250
+00:11:10,247 --> 00:11:12,584
 Log out of the apps that eat your evenings.
 
 336
-00:12:09,250 --> 00:12:11,528
+00:11:12,584 --> 00:11:14,757
 Use a website blocker during work hours.
 
 337
-00:12:11,800 --> 00:12:13,558
+00:11:15,033 --> 00:11:16,718
 And do the opposite for the work.
 
 338
-00:12:13,558 --> 00:12:15,317
+00:11:16,718 --> 00:11:18,402
 Leave the book open on your desk.
 
 339
-00:12:15,317 --> 00:12:17,555
+00:11:18,402 --> 00:11:20,547
 Lay out your gym clothes the night before.
 
 340
-00:12:17,833 --> 00:12:21,150
+00:11:20,833 --> 00:11:23,859
 Some people even keep a separate 'work only' spot.
 
 341
-00:12:21,150 --> 00:12:23,937
+00:11:23,859 --> 00:11:26,400
 A specific desk, a library, a coffee shop.
 
 342
-00:12:23,937 --> 00:12:27,387
+00:11:26,400 --> 00:11:29,547
 Over time, your brain starts linking that place with
 
 343
-00:12:27,387 --> 00:12:27,785
+00:11:29,547 --> 00:11:29,910
 focus.
 
 344
-00:12:28,066 --> 00:12:30,723
+00:11:30,199 --> 00:11:32,580
 Even twenty seconds of extra effort can be enough
 
 345
-00:12:30,723 --> 00:12:31,754
+00:11:32,580 --> 00:11:33,503
 to tip the balance.
 
 346
-00:12:32,033 --> 00:12:33,292
+00:11:33,799 --> 00:11:34,901
 Strategy number five.
 
 347
-00:12:33,292 --> 00:12:35,151
+00:11:34,901 --> 00:11:36,526
 Bundle the boring with the fun.
 
 348
-00:12:35,433 --> 00:12:38,364
+00:11:36,799 --> 00:11:39,602
 Behavioral scientist Katy Milkman tested something
 
 349
-00:12:38,364 --> 00:12:40,123
+00:11:39,602 --> 00:11:41,284
 she calls temptation bundling.
 
 350
-00:12:40,400 --> 00:12:43,487
+00:11:41,566 --> 00:11:44,347
 In her study, people could only listen to addictive
 
 351
-00:12:43,487 --> 00:12:45,848
+00:11:44,347 --> 00:11:46,474
 audiobooks they loved while at the gym.
 
 352
-00:12:45,848 --> 00:12:48,815
+00:11:46,474 --> 00:11:49,147
 They ended up going to the gym significantly more
 
 353
-00:12:48,815 --> 00:12:49,178
+00:11:49,147 --> 00:11:49,474
 often.
 
 354
-00:12:49,466 --> 00:12:50,573
+00:11:49,766 --> 00:11:50,779
 The idea is simple.
 
 355
-00:12:50,573 --> 00:12:53,602
+00:11:50,779 --> 00:11:53,551
 Pair something you should do with something you want
 
 356
-00:12:53,602 --> 00:12:53,952
+00:11:53,551 --> 00:11:53,871
 to do.
 
 357
-00:12:53,952 --> 00:12:56,399
+00:11:53,871 --> 00:11:56,110
 Your favorite podcast only while cleaning.
 
 358
-00:12:56,399 --> 00:12:59,137
+00:11:56,110 --> 00:11:58,615
 Your favorite coffee only while working on that
 
 359
-00:12:59,137 --> 00:12:59,603
+00:11:58,615 --> 00:11:59,042
 project.
 
 360
-00:12:59,866 --> 00:13:01,118
+00:11:59,333 --> 00:12:00,434
 Strategy number six.
 
 361
-00:13:01,118 --> 00:13:02,746
+00:12:00,434 --> 00:12:01,866
 Make future you feel real.
 
 362
-00:13:03,033 --> 00:13:04,647
+00:12:02,133 --> 00:12:03,645
 Remember the stranger problem?
 
 363
-00:13:04,647 --> 00:13:06,046
+00:12:03,645 --> 00:12:04,955
 You can fight it directly.
 
 364
-00:13:06,333 --> 00:13:09,098
+00:12:05,233 --> 00:12:07,781
 Before you put something off, picture tomorrow
 
 365
-00:13:09,098 --> 00:13:10,180
+00:12:07,781 --> 00:12:08,778
 morning in detail.
 
 366
-00:13:10,180 --> 00:13:11,443
+00:12:08,778 --> 00:12:09,941
 Not the vague future.
 
 367
-00:13:11,443 --> 00:13:12,224
+00:12:09,941 --> 00:12:10,661
 The real one.
 
 368
-00:13:12,224 --> 00:13:15,290
+00:12:10,661 --> 00:12:13,485
 You, waking up, remembering the task you didn't do.
 
 369
-00:13:15,566 --> 00:13:18,539
+00:12:13,766 --> 00:12:16,454
 Some people write a short letter to their future
 
 370
-00:13:18,539 --> 00:13:18,849
+00:12:16,454 --> 00:12:16,734
 self.
 
 371
-00:13:18,849 --> 00:13:21,078
+00:12:16,734 --> 00:12:18,750
 Others just ask one simple question.
 
 372
-00:13:21,366 --> 00:13:23,320
+00:12:19,033 --> 00:12:20,892
 Will future me thank me for this, or be
 
 373
-00:13:23,320 --> 00:13:24,122
+00:12:20,892 --> 00:12:21,655
 annoyed with me?
 
 374
-00:13:24,399 --> 00:13:27,205
+00:12:21,933 --> 00:12:24,641
 That small shift turns 'someone else's problem' back
 
 375
-00:13:27,205 --> 00:13:28,176
+00:12:24,641 --> 00:12:25,579
 into your problem.
 
 376
-00:13:28,176 --> 00:13:30,550
+00:12:25,579 --> 00:12:27,870
 And you're much kinder to yourself than to a
 
 377
-00:13:30,550 --> 00:13:31,035
+00:12:27,870 --> 00:12:28,339
 stranger.
 
 378
-00:13:31,299 --> 00:13:32,582
+00:12:28,633 --> 00:12:29,820
 Strategy number seven.
 
 379
-00:13:32,582 --> 00:13:35,615
+00:12:29,820 --> 00:12:32,626
 Create your own deadlines, and work in short bursts.
 
 380
-00:13:35,899 --> 00:13:38,964
+00:12:32,899 --> 00:12:35,674
 In one experiment, Dan Ariely and Klaus Wertenbroch
 
 381
-00:13:38,964 --> 00:13:41,789
+00:12:35,674 --> 00:12:38,232
 gave students proofreading tasks with different
 
 382
-00:13:41,789 --> 00:13:42,750
+00:12:38,232 --> 00:12:39,102
 deadline setups.
 
 383
-00:13:43,033 --> 00:13:45,990
+00:12:39,366 --> 00:12:42,238
 Those with one single final deadline did the worst.
 
 384
-00:13:45,990 --> 00:13:48,773
+00:12:42,238 --> 00:12:44,942
 Those with evenly spaced deadlines did the best.
 
 385
-00:13:49,066 --> 00:13:51,946
+00:12:45,233 --> 00:12:47,956
 Since the delay in our equation kills motivation,
 
 386
-00:13:51,946 --> 00:13:54,238
+00:12:47,956 --> 00:12:50,123
 mini-deadlines bring the reward closer.
 
 387
-00:13:54,533 --> 00:13:56,794
+00:12:50,399 --> 00:12:52,525
 Pair that with something like the Pomodoro
 
 388
-00:13:56,794 --> 00:13:59,594
+00:12:52,525 --> 00:12:55,156
 technique: twenty-five minutes of focused work, then
 
 389
-00:13:59,594 --> 00:14:00,671
+00:12:55,156 --> 00:12:56,168
 a five-minute break.
 
 390
-00:14:00,966 --> 00:14:03,704
+00:12:56,433 --> 00:12:58,935
 A fixed burst is far less intimidating than an
 
 391
-00:14:03,704 --> 00:14:06,084
+00:12:58,935 --> 00:13:01,112
 open-ended afternoon of 'working on it.'
 
 392
-00:14:06,366 --> 00:14:07,675
+00:13:01,399 --> 00:13:02,602
 And here's a bonus one.
 
 393
-00:14:07,675 --> 00:14:10,464
+00:13:02,602 --> 00:13:05,163
 Reconnect the task to something you actually care
 
 394
-00:14:10,464 --> 00:14:10,806
+00:13:05,163 --> 00:13:05,476
 about.
 
 395
-00:14:11,099 --> 00:14:14,009
+00:13:05,766 --> 00:13:08,412
 Remember, tasks with no personal meaning are
 
 396
-00:14:14,009 --> 00:14:15,596
+00:13:08,412 --> 00:13:09,855
 procrastination magnets.
 
 397
-00:14:15,596 --> 00:14:17,448
+00:13:09,855 --> 00:13:11,539
 'Do the tax form' is boring.
 
 398
-00:14:17,448 --> 00:14:20,027
+00:13:11,539 --> 00:13:13,884
 'Do the tax form so I can stop worrying
 
 399
-00:14:20,027 --> 00:14:22,870
+00:13:13,884 --> 00:13:16,470
 about it and enjoy my weekend' is a reason.
 
 400
-00:14:23,166 --> 00:14:24,828
+00:13:16,766 --> 00:13:18,311
 You don't need to love the task.
 
 401
-00:14:24,828 --> 00:14:26,956
+00:13:18,311 --> 00:13:20,290
 You just need to see the line between the
 
 402
-00:14:26,956 --> 00:14:28,410
+00:13:20,290 --> 00:13:21,641
 task and something you love.
 
 403
-00:14:28,699 --> 00:14:29,589
+00:13:21,933 --> 00:13:22,702
 Let's recap.
 
 404
-00:14:30,099 --> 00:14:32,115
+00:13:23,199 --> 00:13:24,965
 Procrastination isn't laziness.
 
 405
-00:14:32,115 --> 00:14:35,171
+00:13:24,965 --> 00:13:27,642
 It's your brain trying to escape a bad feeling.
 
 406
-00:14:35,466 --> 00:14:38,390
+00:13:27,933 --> 00:13:30,616
 The fast, feelings part of your brain wins against
 
 407
-00:14:38,390 --> 00:14:41,138
+00:13:30,616 --> 00:13:33,138
 the slow, planning part, especially when you're
 
 408
-00:14:41,138 --> 00:14:43,068
+00:13:33,138 --> 00:13:34,909
 tired and the reward is far away.
 
 409
-00:14:43,333 --> 00:14:45,941
+00:13:35,199 --> 00:13:37,732
 And you treat your future self like a stranger,
 
 410
-00:14:45,941 --> 00:14:48,216
+00:13:37,732 --> 00:13:39,941
 so dumping work on them feels oddly okay.
 
 411
-00:14:48,499 --> 00:14:51,474
+00:13:40,233 --> 00:13:42,928
 To fight back: forgive yourself, shrink the first
 
 412
-00:14:51,474 --> 00:14:53,963
+00:13:42,928 --> 00:13:45,184
 step, make if-then plans, add friction to
 
 413
-00:14:53,963 --> 00:14:57,059
+00:13:45,184 --> 00:13:47,990
 distractions, bundle tasks with treats, make future
 
 414
-00:14:57,059 --> 00:14:59,366
+00:13:47,990 --> 00:13:50,080
 you feel real, and set mini deadlines.
 
 415
-00:14:59,633 --> 00:15:00,926
+00:13:50,366 --> 00:13:51,449
 One important note.
 
 416
-00:15:00,926 --> 00:15:04,466
+00:13:51,449 --> 00:13:54,411
 If procrastination is seriously affecting your life,
 
 417
-00:15:04,466 --> 00:15:07,734
+00:13:54,411 --> 00:13:57,145
 and it comes with constant low mood, anxiety, or
 
 418
-00:15:07,734 --> 00:15:11,001
+00:13:57,145 --> 00:13:59,879
 trouble focusing on almost everything, it can be
 
 419
-00:15:11,001 --> 00:15:14,473
+00:13:59,879 --> 00:14:02,785
 linked to things like depression, anxiety, or ADHD.
 
 420
-00:15:14,473 --> 00:15:17,332
+00:14:02,785 --> 00:14:05,177
 Talking to a doctor or therapist is a sign
 
 421
-00:15:17,332 --> 00:15:19,102
+00:14:05,177 --> 00:14:06,658
 of strength, not weakness.
 
 422
-00:15:19,366 --> 00:15:21,222
+00:14:06,933 --> 00:14:08,635
 And finally, here's a challenge.
 
 423
-00:15:21,222 --> 00:15:24,179
+00:14:08,635 --> 00:14:11,347
 Pick the one task you've been avoiding the longest.
 
 424
-00:15:24,179 --> 00:15:27,078
+00:14:11,347 --> 00:14:14,005
 Right after this video, give it just five minutes.
 
 425
-00:15:27,366 --> 00:15:29,277
+00:14:14,299 --> 00:14:16,110
 Tell me in the comments what it is.
 
 426
-00:15:29,277 --> 00:15:31,734
+00:14:16,110 --> 00:14:18,438
 Writing it down makes it real, and future you
 
 427
-00:15:31,734 --> 00:15:32,553
+00:14:18,438 --> 00:14:19,214
 will thank you.
 
 428
-00:15:32,833 --> 00:15:35,750
+00:14:19,499 --> 00:14:22,247
 If you found this useful, subscribe for more videos
 
 429
-00:15:35,750 --> 00:15:38,267
+00:14:22,247 --> 00:14:24,618
 on why your brain does the strange things it
 
 430
-00:15:38,267 --> 00:15:38,553
+00:14:24,618 --> 00:14:24,888
 does.
 
 431
-00:15:38,553 --> 00:15:39,926
+00:14:24,888 --> 00:14:26,181
 See you in the next one.

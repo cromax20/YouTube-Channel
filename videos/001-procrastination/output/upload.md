@@ -1,6 +1,6 @@
 # Upload kit — Why You Procrastinate (It's Not Laziness)
 
-Duration: 1:15
+Duration: 14:27
 
 ## Title (use #1, A/B test the others with YouTube 'Test & Compare')
 1. Why You Procrastinate (It's Not Laziness)
@@ -16,7 +16,14 @@ Why do we put things off even when we KNOW it will hurt us later? It's not lazin
 
 ⏱️ Chapters
 0:00 Intro
-0:57 1. It's not laziness
+0:52 1. It's not laziness
+2:52 2. The tug of war in your brain
+4:20 3. Future you is a stranger
+5:22 4. The procrastination equation
+7:03 5. What triggers it
+7:50 6. The real cost
+9:14 7. How to actually stop
+13:21 Recap & final thoughts
 
 📚 Sources & further reading
 • Steel, P. (2007). The nature of procrastination: A meta-analytic and theoretical review. Psychological Bulletin.
